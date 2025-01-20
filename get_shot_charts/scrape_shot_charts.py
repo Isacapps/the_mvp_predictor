@@ -26,7 +26,7 @@ def get_all_shot_charts(seasons, top_n=50):
     return all_data
 
 current_season = "2024-25"
-num_years = 20
+num_years = 15
 start_year = int(current_season.split("-")[0]) - num_years + 1
 
 seasons = [f"{year}-{str(year+1)[-2:]}" for year in range(start_year, start_year + num_years)]

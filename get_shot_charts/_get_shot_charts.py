@@ -6,7 +6,8 @@ def get_shot_chart(player_id, season):
         team_id=0,  # Aucun filtre pour l'équipe
         player_id=player_id,
         season_nullable=season,
-        season_type_all_star='Regular Season'
+        season_type_all_star='Regular Season',
+        context_measure_simple='FGA',
     )
     shot_data = response.get_data_frames()[0]
     return shot_data
