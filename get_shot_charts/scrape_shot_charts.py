@@ -7,7 +7,7 @@ from _get_shot_charts import get_shot_chart
 from best_scorer_ import get_top_players_by_season
 
 
-def get_all_shot_charts(seasons, top_n=50):
+def get_all_shot_charts(seasons, top_n=10):
     all_data = {}
     for season in seasons:
         print(f"Processing season: {season}")
@@ -33,7 +33,7 @@ seasons = [f"{year}-{str(year+1)[-2:]}" for year in range(start_year, start_year
 
 shot_charts = get_all_shot_charts(seasons)
 
-output_dir = "nba_shot_charts"
+output_dir = "data/nba_shot_charts"
 os.makedirs(output_dir, exist_ok=True)
 
 for season, players in shot_charts.items():
