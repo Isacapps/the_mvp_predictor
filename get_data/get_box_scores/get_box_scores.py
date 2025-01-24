@@ -1,4 +1,4 @@
-from get_box_scores import get_boxscore, get_games_by_season
+from get_data.get_box_scores.get_box_scores import get_boxscore, get_games_by_season
 import os
 
 
