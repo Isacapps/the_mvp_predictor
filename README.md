@@ -1,40 +1,34 @@
-### NBA MVP Prediction Project 🏀
-Ce projet vise à prédire le MVP (Most Valuable Player) de la NBA en exploitant un large éventail de données. Nous utilisons des techniques avancées de web scraping, de data engineering et de machine learning pour analyser les performances des joueurs au fil de la saison et fournir des insights exploitables via des visualisations interactives dans Power BI.
+# NBA MVP predictor
 
-## 📊 Données collectées
-Les données proviennent de plusieurs sources fiables :
+Which player statistics set MVP candidates apart?
+This group project collects NBA data from the web and brings them together in a Power BI dashboard to compare players and teams.
 
-Basketball Reference : statistiques détaillées des matchs (moyennes, boxscores, classements, etc.).
-NBA.com : shot charts et autres métriques avancées.
-Ballislife API : highlights et métriques complémentaires.
+The repository covers data collection, cleaning and visualisation. A model to predict the MVP was the original goal and is not included here.
 
-##🔧 Pipeline de traitement des données
-Web Scraping :
+## Data
 
-Récupération automatisée des statistiques des joueurs et des équipes.
-Mise à jour quotidienne des données dès qu'elles sont disponibles.
-Feature Engineering :
+| Data | Source |
+|---|---|
+| Per-game and advanced player statistics, 2010-2025 | Basketball Reference (web scraping) |
+| Player salaries, 2010-2025 | ESPN (web scraping) |
+| Box scores, standings, shot charts, season totals | NBA.com, through `nba_api` |
 
-Création de variables dérivées (efficacité, impact sur l'équipe, tendances de performance).
-Intégration de données contextuelles (classements, adversaires, etc.).
-Nettoyage et Transformation :
+## Dashboard
 
-Standardisation des données pour les rendre exploitables dans les modèles de machine learning.
-Gestion des valeurs manquantes et des incohérences.
-Chargement dans Power BI :
+`NBA_viz.pbix` (open with Power BI Desktop) has six main pages: NBA teams, player statistics, shot charts, player nationality, statistics by role, and team statistics.
 
-Visualisation des performances des joueurs et des équipes.
-Exploration des insights prédictifs grâce à des tableaux de bord interactifs.
+## Files
 
-## 🔍 Objectifs
-Identifier les facteurs déterminants pour remporter le titre de MVP.
-Explorer des visualisations avancées pour comparer les performances des candidats.
-Tester des modèles prédictifs en utilisant des algorithmes de machine learning.
-## 🚀 Technologies utilisées
-Python : scraping et prétraitement des données (BeautifulSoup, pandas, scikit-learn).
-API : intégration des données via des API tierces.
-Kedro : pour gérer la pipeline de traitement des données.
-Power BI : pour la visualisation des insights.
+- `scrape_data/`: web scraping of statistics and salaries
+- `get_data/`: data from the NBA API
+- `process_folder_and_files/`: cleaning, such as adding the season to each file
+- `data/`: collected data (CSV)
+- `NBA_viz.pbix`: Power BI dashboard
 
-## 📈 Résultats attendus
-Le projet vise à produire des prédictions fiables pour le MVP tout en offrant une vue d’ensemble des performances individuelles et collectives dans la NBA. Les tableaux de bord Power BI permettent aux utilisateurs de comprendre rapidement les dynamiques de la saison
+**Tools:** Python (pandas, requests, BeautifulSoup, nba_api), Power BI
+
+## Authors
+
+Isabella Cappiello, Carl-Dimitri Fogue, Célestin Lig
+
+*Fork of the [original repository](https://github.com/akacarlll/the_mvp_predictor) by Carl-Dimitri Fogue, with this README in English.*
