@@ -32,6 +32,4 @@ The repository covers data collection, cleaning and visualisation. A model to pr
 
 Isabella Cappiello, Carl-Dimitri Fogue, Célestin Lig
 
-**My part (Isabella):** the scraper of players' personal data, [`scrape_players_personal_data.ipynb`](scrape_data/scrape_players_personal_data.ipynb).
-
-*Fork of the [original repository](https://github.com/akacarlll/the_mvp_predictor) by Carl-Dimitri Fogue, with this README in English and my scraping notebook added.*
+*Fork of the [original repository](https://github.com/akacarlll/the_mvp_predictor) by Carl-Dimitri Fogue, with this README in English and the notebook that collects players' personal data added.*
