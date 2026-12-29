@@ -11,6 +11,7 @@ The repository covers data collection, cleaning and visualisation. A model to pr
 |---|---|
 | Per-game and advanced player statistics, 2010-2025 | Basketball Reference (web scraping) |
 | Player salaries, 2010-2025 | ESPN (web scraping) |
+| Players' personal data (height, weight, country, date of birth) | NBA website (Selenium) |
 | Box scores, standings, shot charts, season totals | NBA.com, through `nba_api` |
 
 ## Dashboard
@@ -19,16 +20,18 @@ The repository covers data collection, cleaning and visualisation. A model to pr
 
 ## Files
 
-- `scrape_data/`: web scraping of statistics and salaries
+- `scrape_data/`: web scraping of statistics, salaries and players' personal data
 - `get_data/`: data from the NBA API
 - `process_folder_and_files/`: cleaning, such as adding the season to each file
 - `data/`: collected data (CSV)
 - `NBA_viz.pbix`: Power BI dashboard
 
-**Tools:** Python (pandas, requests, BeautifulSoup, nba_api), Power BI
+**Tools:** Python (pandas, BeautifulSoup, Selenium, nba_api), Power BI
 
 ## Authors
 
 Isabella Cappiello, Carl-Dimitri Fogue, Célestin Lig
 
-*Fork of the [original repository](https://github.com/akacarlll/the_mvp_predictor) by Carl-Dimitri Fogue, with this README in English.*
+**My part (Isabella):** the scraper of players' personal data, [`scrape_players_personal_data.ipynb`](scrape_data/scrape_players_personal_data.ipynb).
+
+*Fork of the [original repository](https://github.com/akacarlll/the_mvp_predictor) by Carl-Dimitri Fogue, with this README in English and my scraping notebook added.*
