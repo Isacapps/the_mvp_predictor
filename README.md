@@ -25,11 +25,12 @@ The repository covers data collection, cleaning and visualisation. A model to pr
 - `process_folder_and_files/`: cleaning, such as adding the season to each file
 - `data/`: collected data (CSV)
 - `NBA_viz.pbix`: Power BI dashboard
+- `Presentation.pdf`: slides introducing the data; the results were shown in the dashboard
 
 **Tools:** Python (pandas, BeautifulSoup, Selenium, nba_api), Power BI
 
 ## Authors
 
-Isabella Cappiello, Carl-Dimitri Fogue, Célestin Lig
+Isabella Cappiello, Carl-Dimitri Fogue, Célestin Ligier
 
 *Fork of the [original repository](https://github.com/akacarlll/the_mvp_predictor) by Carl-Dimitri Fogue, with this README in English and the notebook that collects players' personal data added.*
